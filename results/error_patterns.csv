@@ -1,0 +1,49 @@
+Actual,Predicted,Jumlah Kesalahan
+Shirt,T-shirt/top,108
+T-shirt/top,Shirt,76
+Pullover,Coat,69
+Ankle boot,Sneaker,63
+Pullover,Shirt,62
+Shirt,Coat,54
+Coat,Shirt,53
+Shirt,Pullover,43
+Coat,Pullover,34
+Shirt,Dress,23
+Dress,Coat,22
+Coat,Dress,18
+Dress,Shirt,17
+Pullover,Dress,16
+T-shirt/top,Dress,16
+T-shirt/top,Pullover,16
+Sneaker,Sandal,14
+Sneaker,Ankle boot,14
+Pullover,T-shirt/top,13
+Sandal,Sneaker,12
+Bag,Shirt,10
+Dress,T-shirt/top,9
+T-shirt/top,Bag,8
+Dress,Trouser,8
+Ankle boot,Sandal,6
+Shirt,Trouser,5
+Sandal,Ankle boot,4
+Trouser,Dress,4
+T-shirt/top,Coat,4
+Bag,Sandal,3
+Dress,Pullover,3
+Bag,Sneaker,3
+Bag,Trouser,2
+Pullover,Bag,2
+Bag,Pullover,2
+Trouser,Bag,1
+T-shirt/top,Sneaker,1
+Trouser,Shirt,1
+Pullover,Trouser,1
+Trouser,Coat,1
+Sandal,Bag,1
+Sandal,Trouser,1
+Coat,Sandal,1
+Coat,T-shirt/top,1
+Bag,T-shirt/top,1
+Shirt,Bag,1
+Bag,Coat,1
+Bag,Dress,1

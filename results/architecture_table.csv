@@ -1,0 +1,22 @@
+Model,Layer,Output Shape,Activation,Parameters
+Baseline,Flatten,"(None, 784)",-,0
+Baseline,Dense,"(None, 64)",relu,50240
+Baseline,Dense,"(None, 10)",softmax,650
+CNN Usulan,Conv2D,"(None, 28, 28, 32)",relu,320
+CNN Usulan,MaxPooling2D,"(None, 14, 14, 32)",-,0
+CNN Usulan,Conv2D,"(None, 14, 14, 32)",relu,9248
+CNN Usulan,Flatten,"(None, 6272)",-,0
+CNN Usulan,Dense,"(None, 64)",relu,401472
+CNN Usulan,Dense,"(None, 10)",softmax,650
+Variasi 1,Conv2D,"(None, 28, 28, 32)",relu,320
+Variasi 1,MaxPooling2D,"(None, 14, 14, 32)",-,0
+Variasi 1,Flatten,"(None, 6272)",-,0
+Variasi 1,Dense,"(None, 64)",relu,401472
+Variasi 1,Dense,"(None, 10)",softmax,650
+Variasi 2,Conv2D,"(None, 28, 28, 32)",relu,320
+Variasi 2,MaxPooling2D,"(None, 14, 14, 32)",-,0
+Variasi 2,Conv2D,"(None, 14, 14, 32)",relu,9248
+Variasi 2,Conv2D,"(None, 14, 14, 32)",relu,9248
+Variasi 2,Flatten,"(None, 6272)",-,0
+Variasi 2,Dense,"(None, 64)",relu,401472
+Variasi 2,Dense,"(None, 10)",softmax,650
